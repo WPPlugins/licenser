@@ -1,0 +1,23 @@
+{
+    "name": "licenserwp/licenser",
+    "description": "Self-Hosted license manager for WordPress Plugins and Themes",
+    "type": "wordpress-plugin",
+    "autoload": {
+        "psr-4": {
+            "Licenser\\": "includes/",
+            "Licenser\\Controllers\\" : "includes/controllers/",
+            "Licenser\\Traits\\" : "includes/traits/",
+            "Licenser\\Models\\" : "includes/models/",
+            "Licenser\\Addons\\" : "addons/"
+
+        },
+        "files": [ "includes/functions.php" ]
+    },
+    "authors": [
+        {
+            "name": "Akhtarujjaman Shuvo",
+            "email": "aktarujjman@gmail.com"
+        }
+    ],
+    "require": {}
+}

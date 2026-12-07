@@ -1,0 +1,207 @@
+/**
+ * Licenser WooCommerce Admin Styles (Product Data & Order Meta Box)
+ *
+ * Strictly scoped to Licenser containers on WooCommerce product & order screens.
+ * Contrast and typography aligned with WCAG 2.1 AA.
+ */
+
+.licenser-wc-variation-box {
+	margin: 14px 0 8px !important;
+	padding: 0 !important;
+	border: 1px solid #858b94;
+	border-radius: 10px;
+	background: #f4f6f9;
+	overflow: hidden;
+	clear: both;
+}
+
+.licenser-wc-variation-box__header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 10px 14px;
+	background: #e4e7ee;
+	border-bottom: 1px solid #cfd5df;
+	font-size: 13.5px;
+	font-weight: 600;
+	color: #111827;
+}
+
+.licenser-wc-variation-box__header .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: var(--wp-admin-theme-color, #0066cc);
+}
+
+.licenser-wc-variation-box .licenser-wc-options-group {
+	padding: 12px 14px 14px;
+	border: 0;
+}
+
+.licenser-wc-variation-box .licenser-wc-check-row {
+	margin: 0 0 12px !important;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.licenser-wc-variation-box .licenser-wc-check-row label {
+	float: none;
+	margin: 0;
+	width: auto;
+	font-size: 13.5px;
+	font-weight: 600;
+	color: #111827;
+}
+
+.licenser-wc-variation-box .licenser-wc-check-row input[type="checkbox"] {
+	margin: 0 !important;
+}
+
+.licenser-wc-variation-box .licenser-wc-check-row .description {
+	display: block;
+	width: 100%;
+	margin: 2px 0 0 !important;
+	font-size: 13px;
+	color: #4b5563;
+	font-style: normal;
+}
+
+.licenser-wc-variation-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 10px 14px;
+}
+
+.licenser-wc-variation-grid .form-row {
+	float: none !important;
+	width: auto !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.licenser-wc-variation-grid .form-row-full {
+	grid-column: 1 / -1;
+}
+
+.licenser-wc-variation-grid label {
+	display: block;
+	margin: 0 0 4px !important;
+	font-weight: 600;
+	font-size: 13px;
+	color: #374151;
+}
+
+.licenser-wc-variation-grid select {
+	width: 100% !important;
+	max-width: none !important;
+}
+
+/* WooCommerce Order Admin Meta Box */
+.licenser-order-metabox {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.licenser-order-metabox__empty {
+	margin: 4px 0;
+	color: #4b5563;
+	font-size: 13px;
+}
+
+.licenser-order-key-card {
+	border: 1px solid #cfd5df;
+	border-radius: 10px;
+	background: #f4f6f9;
+	padding: 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.licenser-order-key-card__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: 13.5px;
+	color: #111827;
+}
+
+.licenser-order-key-card__pkg {
+	font-size: 12.5px;
+	color: #4b5563;
+}
+
+.licenser-order-key-card__key {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	background: #ffffff;
+	border: 1px solid #858b94;
+	border-radius: 6px;
+	padding: 6px 9px;
+}
+
+.licenser-order-key-card__key code {
+	background: transparent;
+	padding: 0;
+	font-size: 12.5px;
+	color: #111827;
+	word-break: break-all;
+}
+
+.licenser-order-key-card__foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: 12.5px;
+	color: #374151;
+	padding-top: 6px;
+	border-top: 1px solid #dde1e8;
+}
+
+.licenser-wc-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	border: 1px solid transparent;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.licenser-wc-badge--active {
+	background: #dcfce7;
+	border-color: #86efac;
+	color: #14532d;
+}
+
+.licenser-wc-badge--expiring_soon {
+	background: #fef3c7;
+	border-color: #fcd34d;
+	color: #78350f;
+}
+
+.licenser-wc-badge--expired {
+	background: #fee2e2;
+	border-color: #fca5a5;
+	color: #991b1b;
+}
+
+.licenser-wc-badge--inactive {
+	background: #e5e7eb;
+	border-color: #cbd5e1;
+	color: #374151;
+}
+
+.licenser-order-metabox a:focus-visible,
+.licenser-order-metabox button:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #0066cc);
+	outline-offset: 2px;
+}
